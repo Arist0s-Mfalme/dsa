@@ -1,0 +1,5 @@
+f = open('ogoti.txt')
+txt = f.readlines()
+print(type(txt))
+print(txt)
+f.close()
