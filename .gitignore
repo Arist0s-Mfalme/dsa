@@ -65,3 +65,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
+#remove compiled C code
+stack
