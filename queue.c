@@ -4,7 +4,7 @@
 #define max 7 //maximun capacity of the queue
 
 //initialize
-int queue[7], front, rear;
+int queue[7], front, rear, i, choice;
 
 void insertion(void);
 void deletion(void);
@@ -13,7 +13,7 @@ void display(void);
 //main function
 int main()
 {
-    printf("\n\tQUEUE IMPLEMENTATION USING AN ARRAY")
+    printf("\n\tQUEUE IMPLEMENTATION USING AN ARRAY");
     printf("\n\t 1.ENQUEUE\n\t 2.DEQUEUE\n\t 3.DISPLAY\n\t 4.EXIT");
     do
     {
@@ -76,13 +76,12 @@ void deletion()
     else
     {
         printf("\n Deleted Element is %d",queue[front++]);
-        x++;
     } 
 }
 
 
  //display
- void deletion()
+ void display()
 {
     if(front==rear)
     {
