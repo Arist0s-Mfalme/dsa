@@ -1,3 +1,6 @@
+// implementation of stack using array
+
+
 #include<stdio.h>
 
 //initialize
