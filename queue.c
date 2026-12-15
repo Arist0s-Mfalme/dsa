@@ -60,7 +60,7 @@ void insertion()
         printf("\n Queue is Full");
     else
     {
-        printf("\n Enter no %d:",rear++);
+        printf("\n Enter no %d:",rear+1);
         scanf("%d",&queue[rear++]);
     }
 }
