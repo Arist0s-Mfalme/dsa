@@ -1,9 +1,11 @@
 //insert a node at the beginning of the list
+//time complexity O(1)
 #include<stdlib.h>
 #include<stdio.h>
 
 struct Node {
     int data;
+        Print();
     struct Node* next;
 };
 
